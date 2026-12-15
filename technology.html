@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#15375b">
+    <meta name="description" content="Një vizion imagjinar për teknologjinë dhe shpikjet e Kosovës në vitin 2050.">
+    <title>Teknologjia në vitin 2050 — Kosova</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --navy: #15375b;
+            --deep-navy: #102a45;
+            --blue: #315f89;
+            --gold: #e7bd53;
+            --ink: #263342;
+            --paper: #f2f4f6;
+            --line: #dce2e8;
+            --white: #fff;
+            --serif: Georgia, "Times New Roman", serif;
+            --sans: "Segoe UI", Arial, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+        body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+        a { color: var(--blue); }
+        a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+        .wide { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+        .topline { height: 5px; background: linear-gradient(90deg, var(--gold) 0 34%, var(--navy) 34% 100%); }
+        .masthead { background: var(--navy); color: var(--white); }
+        .masthead-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+        .identity { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+        .identity-mark { width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid #ffffff5c; border-radius: 50%; color: var(--gold); font-family: var(--serif); font-size: 19px; }
+        .identity-copy { display: grid; gap: 3px; }
+        .identity-copy strong { font-size: 14px; font-weight: 650; letter-spacing: .015em; }
+        .identity-copy span { color: #d4dfeb; font-size: 11px; }
+        .masthead-label { display: inline-flex; align-items: center; gap: 9px; padding: 8px 11px; border: 1px solid #ffffff55; border-radius: 3px; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+        .masthead-label::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+        .navigation { background: var(--white); border-bottom: 1px solid var(--line); }
+        .navigation-inner { display: flex; align-items: center; gap: 27px; min-height: 48px; }
+        .navigation a { display: inline-flex; align-items: center; min-height: 48px; color: #425367; font-size: 11px; font-weight: 600; text-decoration: none; }
+        .navigation a:hover, .navigation a[aria-current="page"] { color: var(--blue); text-decoration: underline; text-underline-offset: 5px; }
+        .skip-link { position: absolute; z-index: 3; left: 12px; top: -50px; padding: 10px 14px; background: var(--white); color: var(--navy); }
+        .skip-link:focus { top: 12px; }
+        .page { padding-block: 42px 72px; }
+        .document { max-width: 1030px; margin-inline: auto; padding: clamp(24px, 5vw, 58px); background: var(--white); border: 1px solid #e6eaee; box-shadow: 0 8px 28px #1c38520a; }
+        .document-label { margin: 0; color: var(--blue); font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+        h1 { max-width: 790px; margin: 16px 0 14px; color: var(--deep-navy); font-family: var(--serif); font-size: clamp(39px, 6vw, 64px); font-weight: 400; letter-spacing: -.05em; line-height: 1.04; }
+        .standfirst { max-width: 740px; margin: 0; color: #526276; font: 18px/1.75 var(--serif); }
+        .lead-photo { margin: 23px 0 0; }
+        .lead-photo img { display: block; width: 100%; aspect-ratio: 1.85; object-fit: cover; background: #e6eaee; }
+        .lead-photo figcaption { margin-top: 8px; color: #6a7685; font-size: 10px; line-height: 1.7; }
+        .document-meta { display: flex; flex-wrap: wrap; gap: 9px 22px; margin-top: 20px; color: #6a7685; font-size: 11px; }
+        .document-meta span + span::before { content: "•"; margin-right: 10px; color: #b08a28; }
+        .notice { margin-top: 28px; padding: 15px 18px; border: 1px solid #eadcae; border-left: 4px solid var(--gold); background: #fcf8eb; color: #5b523a; font-size: 12px; line-height: 1.75; }
+        .notice strong { color: #3e392b; }
+        .reading-layout { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: clamp(30px, 5vw, 64px); margin-top: 40px; }
+        .contents { align-self: start; position: sticky; top: 18px; padding: 14px 0 14px 16px; border-left: 2px solid #e4e9ee; }
+        .contents h2 { margin: 0 0 12px; color: #7a8490; font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+        .contents ol { display: grid; gap: 11px; margin: 0; padding: 0; list-style: none; }
+        .contents a { color: #526276; font-size: 11px; line-height: 1.5; text-decoration: none; }
+        .contents a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+        .article { min-width: 0; }
+        .article section { padding: 0 0 27px; }
+        .article section + section { padding-top: 26px; border-top: 1px solid var(--line); }
+        .article h2 { margin: 0 0 12px; color: var(--deep-navy); font: 400 clamp(24px, 3vw, 31px)/1.22 var(--serif); letter-spacing: -.025em; }
+        .article p { margin: 0 0 14px; color: #435163; font-size: 14px; line-height: 1.9; }
+        .article p:last-child { margin-bottom: 0; }
+        .article strong { color: #26394d; }
+        .article .closing-thought { margin-top: 4px; padding: 17px 19px; border-left: 3px solid var(--blue); background: #f3f6f9; color: #33475b; font-family: var(--serif); font-size: 16px; line-height: 1.75; }
+        .sources { padding-top: 18px; border-top: 1px solid var(--line); }
+        .sources h2 { margin: 0 0 8px; color: var(--deep-navy); font-size: 13px; }
+        .sources p { margin: 0; color: #647284; font-size: 11px; line-height: 1.8; }
+        .footer { background: var(--deep-navy); color: #d9e2eb; }
+        .footer-inner { display: flex; justify-content: space-between; gap: 30px; padding-block: 24px; }
+        .footer p { max-width: 760px; margin: 0; font-size: 10px; line-height: 1.8; }
+        .footer strong { color: #fff; }
+        .footer a { flex: 0 0 auto; align-self: flex-start; color: #f1d27f; font-size: 10px; text-decoration: none; }
+        .footer a:hover { text-decoration: underline; }
+        @media (max-width: 720px) {
+            .wide { width: calc(100% - 32px); }
+            .masthead-inner { min-height: 72px; }
+            .masthead-label { max-width: 140px; font-size: 8px; line-height: 1.5; }
+            .navigation-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; padding-block: 4px; }
+            .navigation a { min-width: 0; min-height: 48px; padding: 8px 4px; font-size: 12px; line-height: 1.35; border-bottom: 1px solid #eef1f4; }
+            .page { padding-block: 18px 34px; }
+            .document { padding: 24px 18px; }
+            .standfirst { font-size: 17px; }
+            .reading-layout { grid-template-columns: 1fr; gap: 24px; margin-top: 26px; }
+            .contents { position: static; padding: 13px 15px; border: 1px solid var(--line); border-left: 3px solid var(--gold); background: #fafbfd; }
+            .contents ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; }
+            .contents a { display: flex; min-height: 44px; align-items: center; padding-block: 5px; font-size: 12px; }
+            .article p { font-size: 15px; line-height: 1.75; }
+            .sources p { font-size: 12px; }
+            .footer-inner { flex-direction: column; gap: 13px; }
+            .footer p { font-size: 12px; }
+            .footer a { display: inline-flex; min-height: 44px; align-items: center; font-size: 12px; }
+        }
+        @media (max-width: 380px) {
+            .identity { gap: 9px; }
+            .identity-mark { width: 37px; height: 37px; }
+            .identity-copy strong { font-size: 12px; }
+            .identity-copy span { font-size: 9px; }
+            .masthead-label { max-width: 116px; padding: 7px 8px; }
+            .contents ol { grid-template-columns: 1fr; }
+        }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Kalo te teknologjia</a>
+    <div class="topline" aria-hidden="true"></div>
+    <header>
+        <div class="masthead">
+            <div class="wide masthead-inner">
+                <a class="identity" href="index.html#top" aria-label="Kryefaqja e vizionit Kosova 2050">
+                    <span class="identity-mark" aria-hidden="true">K</span>
+                    <span class="identity-copy">
+                        <strong>Kosova 2050</strong>
+                        <span>Një vizion personal për të ardhmen</span>
+                    </span>
+                </a>
+                <span class="masthead-label">Koncept jozyrtar</span>
+            </div>
+        </div>
+        <nav class="navigation" aria-label="Navigimi kryesor">
+            <div class="wide navigation-inner">
+                <a href="index.html">Vizioni kryesor</a>
+                <a href="technology.html" aria-current="page">Teknologjia në vitin 2050</a>
+                <a href="military.html">Siguria dhe mbrojtja ↗</a>
+                <a href="world.html">Kosova në botë</a>
+                <a href="hopes.html">Shpresat e mia</a>
+                <a href="projects.html">Projektet tona</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="wide page" id="main">
+        <article class="document" id="top">
+            <header class="document-header">
+                <p class="document-label">VIZION PERSONAL · SHPIKJE IMAGJINARE</p>
+                <h1>Teknologjia e Kosovës në vitin 2050</h1>
+                <p class="standfirst">Çfarë shpikjesh mund të krijojmë nëse investojmë në dije, kreativitet dhe ide që ua përmirësojnë jetën njerëzve? Ja disa nga gjërat që unë përfytyroj.</p>
+                <figure class="lead-photo">
+                    <img src="images/solar-panels-illustration.jpg" width="1200" height="675" alt="Rreshta panelesh diellore nën një qiell me re" fetchpriority="high">
+                    <figcaption>Foto ilustruese e paneleve diellore; nuk paraqet një projekt në Kosovë. Burimi: <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a>.</figcaption>
+                </figure>
+                <div class="document-meta" aria-label="Detajet e dokumentit">
+                    <span>Një imagjinatë për të ardhmen</span>
+                    <span>Jo parashikim shkencor</span>
+                </div>
+                <aside class="notice" aria-label="Njoftim i rëndësishëm">
+                    <strong>Shënim:</strong> Shpikjet dhe pajisjet në këtë faqe janë ide imagjinare, jo teknologji që ekziston apo garanci se do të krijohet. Për pjesën ushtarake, fokusi është te mbrojtja e njerëzve dhe shpëtimi—jo te projektimi i armëve.
+                </aside>
+            </header>
+
+            <div class="reading-layout">
+                <nav class="contents" aria-label="Përmbajtja e faqes së teknologjisë">
+                    <h2>Në këtë faqe</h2>
+                    <ol>
+                        <li><a href="#assistant">Asistenti digjital</a></li>
+                        <li><a href="#energy">Energjia dhe mjedisi</a></li>
+                        <li><a href="#health">Shëndetësia</a></li>
+                        <li><a href="#learning">Arsimi dhe shpikjet</a></li>
+                        <li><a href="#agriculture">Bujqësia dhe prodhimi</a></li>
+                        <li><a href="#safety">Siguria dhe shpëtimi</a></li>
+                        <li><a href="#responsible">Teknologji me përgjegjësi</a></li>
+                    </ol>
+                </nav>
+
+                <div class="article">
+                    <section id="assistant">
+                        <h2>Një asistent digjital që flet gjuhën tonë</h2>
+                        <p>Përfytyroj një asistent digjital të krijuar për njerëzit e Kosovës, që kupton shqipen dhe gjuhët e tjera që fliten këtu. Mund të ndihmojë një nxënës të ushtrojë matematikën, t'ia shpjegojë një dokument dikujt në gjuhë të thjeshtë ose ta drejtojë një qytetar te shërbimi publik që i duhet.</p>
+                        <p>Asistenti do të ishte i dobishëm, por nuk do të zëvendësonte mësuesit, mjekët apo njerëzit e vërtetë. Të dhënat personale do të mbroheshin dhe përdoruesit do të mund ta kuptonin kur po flasin me një program, jo me njeri.</p>
+                    </section>
+
+                    <section id="energy">
+                        <h2>Shpikje për energjinë dhe natyrën</h2>
+                        <p>Imagjinoj shtëpi dhe ndërtesa që kursejnë energji dhe e prodhojnë një pjesë të saj nga dielli. Rrjete më të mençura energjetike mund të ndihmojnë në ruajtjen e energjisë së pastër dhe në furnizim më të qëndrueshëm të qyteteve e fshatrave.</p>
+                        <p>Sensorë të vegjël mund të ndihmojnë në vëzhgimin e lumenjve, pyjeve dhe cilësisë së ajrit. Nëse zbulohet ndotje ose rrezik zjarri, komunitetet mund të njoftohen më shpejt. Do të doja që teknologjia ta ndihmonte Kosovën të kujdesej për natyrën, jo thjesht ta përdorte atë.</p>
+                    </section>
+
+                    <section id="health">
+                        <h2>Teknologji që u vjen në ndihmë mjekëve</h2>
+                        <p>Në vitin 2050, pajisje të thjeshta mund t'i ndihmojnë njerëzit ta ndjekin shëndetin e tyre dhe t'i ndajnë matjet me profesionistët shëndetësorë, nëse dëshirojnë. Konsulta në distancë mund ta bëjë më të lehtë marrjen e këshillave, sidomos për ata që jetojnë larg spitaleve.</p>
+                        <p>Një shembull i veçantë është mjeti i inteligjencës artificiale për shqyrtimin e shenjave të kancerit të lëkurës, të cilin e ka krijuar vëllai im, Meris Bellagoshi. Ai analizon fotografi të lëkurës për të sinjalizuar ndryshime që mund të kërkojnë kontroll nga mjeku. Mjeti nuk vendos diagnozë dhe nuk zëvendëson dermatologun; përdorimi i tij në kujdesin shëndetësor do të kërkonte vlerësim profesional dhe mbrojtje të privatësisë.</p>
+                        <p>Unë përfytyroj gjithashtu laboratorë dhe universitete në Kosovë që punojnë për mjete të reja diagnostikuese, pajisje rehabilitimi dhe mënyra më të mira për t'u kujdesur për pacientët. Vendimet e rëndësishme shëndetësore do të mbeteshin në duart e profesionistëve dhe pacientëve.</p>
+                    </section>
+
+                    <section id="learning">
+                        <h2>Shkolla ku nxënësit shpikin gjëra</h2>
+                        <p>Shpresoj që shkollat dhe bibliotekat të kenë laboratorë ku nxënësit mund të provojnë ide, të ndërtojnë robotë të vegjël, të mësojnë programim dhe të punojnë së bashku për probleme reale. Një nxënës mund të krijojë një sistem për kursimin e ujit; një tjetër, një aplikacion që i ndihmon njerëzit të gjejnë aktivitetet kulturore në qytetin e tyre.</p>
+                        <p>Universitetet, mësuesit, bizneset dhe shpikësit e rinj mund të punojnë së bashku. Kështu, idetë e mira nuk mbeten vetëm në klasë—ato mund të bëhen mjete dhe shërbime të dobishme për komunitetin.</p>
+                    </section>
+
+                    <section id="agriculture">
+                        <h2>Bujqësi dhe prodhim më të mençur</h2>
+                        <p>Teknologjia mund të ndihmojë edhe në fshatra e punishte. Për shembull, sensorët mund t'u tregojnë fermerëve kur toka ka nevojë për ujë, ndërsa makineritë e sigurta mund të kryejnë punë të përsëritura dhe të rënda. Punishtet mund të përdorin pajisje të sakta për të krijuar produkte cilësore që mbajnë shenjën e Kosovës.</p>
+                        <p>Këto janë mundësi që unë i imagjinoj, jo premtime për pajisje të caktuara. Ideja kryesore është që teknologjia t'ua lehtësojë punën njerëzve dhe t'i ndihmojë bizneset vendore të rriten.</p>
+                    </section>
+
+                    <section id="safety">
+                        <h2>Siguria, mbrojtja dhe shpëtimi</h2>
+                        <p>Për të ardhmen e ushtrisë dhe shërbimeve të emergjencës, përfytyroj teknologji që mbron jetën: komunikime që vazhdojnë të funksionojnë gjatë fatkeqësive, paralajmërime të hershme për rreziqe, pajisje mbrojtëse më të mira, ndihmë mjekësore të shpejtë dhe robotë kërkim-shpëtimi që mund të ndihmojnë pas tërmeteve ose zjarreve.</p>
+                        <p>Gjithashtu përfytyroj automjete të mbrojtura për transportin e ekipeve mjekësore dhe evakuimin e civilëve gjatë emergjencave. Do të shërbenin për shpëtim dhe mbrojtje, jo për sulm.</p>
+                        <p>Nuk po projektoj ose përshkruaj armë. Në këtë vizion, përparësia është mbrojtja e civilëve, ndihma për njerëzit në rrezik, trajnimi për emergjenca dhe shërbimi i përgjegjshëm nën ligj e mbikëqyrje civile. Teknologjia duhet të ndihmojë në ruajtjen e paqes dhe të jetëve.</p>
+                    </section>
+
+                    <section id="responsible">
+                        <h2>Teknologji e përparuar, por me përgjegjësi</h2>
+                        <p>Nuk mjafton të shpikim pajisje të reja. Duhet të sigurohemi se ato janë të sigurta, se respektojnë privatësinë dhe se mund t'i përdorin njerëz me nevoja të ndryshme. Shpikjet duhet të ndihmojnë njerëzit në të gjitha pjesët e Kosovës, jo vetëm ata që kanë mundësi t'i blejnë pajisjet më të shtrenjta.</p>
+                        <p>Përfytyroj Kosovën si një vend ku të rinjtë guxojnë të provojnë ide, të mësojnë nga gabimet dhe të krijojnë zgjidhje të dobishme. Ndoshta një nga shpikjet më të rëndësishme të vitit 2050 do të vijë pikërisht nga një ide që dikush e ka sot në shkollë.</p>
+                        <p class="closing-thought">Ëndrra ime është që Kosova të njihet për teknologjinë që krijon dhe, mbi të gjitha, për mënyrën se si ajo ua përmirëson jetën njerëzve.</p>
+                    </section>
+
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Burime dhe shënim</h2>
+                        <p>Për një shembull të sotëm të shërbimeve publike digjitale, shihni <a href="https://ekosova.rks-gov.net/" target="_blank" rel="noopener noreferrer">platformën zyrtare eKosova</a>. Ajo është burim për informacionin mbi shërbimet që ekzistojnë sot; shpikjet e përshkruara këtu janë imagjinare, jo parashikime teknike.</p>
+                    </section>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="wide footer-inner">
+            <p><strong>Vizion personal dhe jozyrtar.</strong> Kjo faqe nuk është krijuar, miratuar ose sponsorizuar nga asnjë qeveri apo organizatë. Idetë teknologjike për vitin 2050 janë imagjinare.<br><br><strong>Punuar nga:</strong> Meris Bellagoshi dhe Almir Bellagoshi.</p>
+            <a href="#top">Kthehu në fillim ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

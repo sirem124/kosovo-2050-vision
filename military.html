@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#15375b">
+    <meta name="description" content="Një vizion personal për sigurinë, mbrojtjen civile dhe shërbimin publik në Kosovën e vitit 2050.">
+    <title>Siguria dhe mbrojtja në vitin 2050 — Kosova</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --navy: #15375b;
+            --deep-navy: #102a45;
+            --blue: #315f89;
+            --gold: #e7bd53;
+            --ink: #263342;
+            --paper: #f2f4f6;
+            --line: #dce2e8;
+            --white: #fff;
+            --serif: Georgia, "Times New Roman", serif;
+            --sans: "Segoe UI", Arial, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+        body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+        a { color: var(--blue); }
+        a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+        .wide { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+        .topline { height: 5px; background: linear-gradient(90deg, var(--gold) 0 34%, var(--navy) 34% 100%); }
+        .masthead { background: var(--navy); color: var(--white); }
+        .masthead-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+        .identity { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+        .identity-mark { width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid #ffffff5c; border-radius: 50%; color: var(--gold); font-family: var(--serif); font-size: 19px; }
+        .identity-copy { display: grid; gap: 3px; }
+        .identity-copy strong { font-size: 14px; font-weight: 650; letter-spacing: .015em; }
+        .identity-copy span { color: #d4dfeb; font-size: 11px; }
+        .masthead-label { display: inline-flex; align-items: center; gap: 9px; padding: 8px 11px; border: 1px solid #ffffff55; border-radius: 3px; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+        .masthead-label::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+        .navigation { background: var(--white); border-bottom: 1px solid var(--line); }
+        .navigation-inner { display: flex; align-items: center; gap: 27px; min-height: 48px; }
+        .navigation a { display: inline-flex; align-items: center; min-height: 48px; color: #425367; font-size: 11px; font-weight: 600; text-decoration: none; }
+        .navigation a:hover, .navigation a[aria-current="page"] { color: var(--blue); text-decoration: underline; text-underline-offset: 5px; }
+        .skip-link { position: absolute; z-index: 3; left: 12px; top: -50px; padding: 10px 14px; background: var(--white); color: var(--navy); }
+        .skip-link:focus { top: 12px; }
+        .page { padding-block: 42px 72px; }
+        .document { max-width: 1030px; margin-inline: auto; padding: clamp(24px, 5vw, 58px); background: var(--white); border: 1px solid #e6eaee; box-shadow: 0 8px 28px #1c38520a; }
+        .document-label { margin: 0; color: var(--blue); font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+        h1 { max-width: 790px; margin: 16px 0 14px; color: var(--deep-navy); font-family: var(--serif); font-size: clamp(39px, 6vw, 64px); font-weight: 400; letter-spacing: -.05em; line-height: 1.04; }
+        .standfirst { max-width: 740px; margin: 0; color: #526276; font: 18px/1.75 var(--serif); }
+        .document-meta { display: flex; flex-wrap: wrap; gap: 9px 22px; margin-top: 20px; color: #6a7685; font-size: 11px; }
+        .document-meta span + span::before { content: "•"; margin-right: 10px; color: #b08a28; }
+        .notice { margin-top: 28px; padding: 15px 18px; border: 1px solid #eadcae; border-left: 4px solid var(--gold); background: #fcf8eb; color: #5b523a; font-size: 12px; line-height: 1.75; }
+        .notice strong { color: #3e392b; }
+        .reading-layout { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: clamp(30px, 5vw, 64px); margin-top: 40px; }
+        .contents { align-self: start; position: sticky; top: 18px; padding: 14px 0 14px 16px; border-left: 2px solid #e4e9ee; }
+        .contents h2 { margin: 0 0 12px; color: #7a8490; font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+        .contents ol { display: grid; gap: 11px; margin: 0; padding: 0; list-style: none; }
+        .contents a { color: #526276; font-size: 11px; line-height: 1.5; text-decoration: none; }
+        .contents a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+        .article { min-width: 0; }
+        .article section { padding: 0 0 27px; }
+        .article section + section { padding-top: 26px; border-top: 1px solid var(--line); }
+        .article h2 { margin: 0 0 12px; color: var(--deep-navy); font: 400 clamp(24px, 3vw, 31px)/1.22 var(--serif); letter-spacing: -.025em; }
+        .article p { margin: 0 0 14px; color: #435163; font-size: 14px; line-height: 1.9; }
+        .article p:last-child { margin-bottom: 0; }
+        .article .closing-thought { margin-top: 4px; padding: 17px 19px; border-left: 3px solid var(--blue); background: #f3f6f9; color: #33475b; font-family: var(--serif); font-size: 16px; line-height: 1.75; }
+        .footer { background: var(--deep-navy); color: #d9e2eb; }
+        .footer-inner { display: flex; justify-content: space-between; gap: 30px; padding-block: 24px; }
+        .footer p { max-width: 760px; margin: 0; font-size: 10px; line-height: 1.8; }
+        .footer strong { color: #fff; }
+        .footer a { flex: 0 0 auto; align-self: flex-start; color: #f1d27f; font-size: 10px; text-decoration: none; }
+        .footer a:hover { text-decoration: underline; }
+        @media (max-width: 720px) {
+            .wide { width: calc(100% - 32px); }
+            .masthead-inner { min-height: 72px; }
+            .masthead-label { max-width: 140px; font-size: 8px; line-height: 1.5; }
+            .navigation-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; padding-block: 4px; }
+            .navigation a { min-width: 0; min-height: 48px; padding: 8px 4px; font-size: 12px; line-height: 1.35; border-bottom: 1px solid #eef1f4; }
+            .page { padding-block: 18px 34px; }
+            .document { padding: 24px 18px; }
+            .standfirst { font-size: 17px; }
+            .reading-layout { grid-template-columns: 1fr; gap: 24px; margin-top: 26px; }
+            .contents { position: static; padding: 13px 15px; border: 1px solid var(--line); border-left: 3px solid var(--gold); background: #fafbfd; }
+            .contents ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; }
+            .contents a { display: flex; min-height: 44px; align-items: center; padding-block: 5px; font-size: 12px; }
+            .article p { font-size: 15px; line-height: 1.75; }
+            .sources p { font-size: 12px; }
+            .footer-inner { flex-direction: column; gap: 13px; }
+            .footer p { font-size: 12px; }
+            .footer a { display: inline-flex; min-height: 44px; align-items: center; font-size: 12px; }
+        }
+        @media (max-width: 380px) {
+            .identity { gap: 9px; }
+            .identity-mark { width: 37px; height: 37px; }
+            .identity-copy strong { font-size: 12px; }
+            .identity-copy span { font-size: 9px; }
+            .masthead-label { max-width: 116px; padding: 7px 8px; }
+            .contents ol { grid-template-columns: 1fr; }
+        }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Kalo te faqja e sigurisë</a>
+    <div class="topline" aria-hidden="true"></div>
+    <header>
+        <div class="masthead">
+            <div class="wide masthead-inner">
+                <a class="identity" href="index.html#top" aria-label="Kryefaqja e vizionit Kosova 2050">
+                    <span class="identity-mark" aria-hidden="true">K</span>
+                    <span class="identity-copy">
+                        <strong>Kosova 2050</strong>
+                        <span>Një vizion personal për të ardhmen</span>
+                    </span>
+                </a>
+                <span class="masthead-label">Koncept jozyrtar</span>
+            </div>
+        </div>
+        <nav class="navigation" aria-label="Navigimi kryesor">
+            <div class="wide navigation-inner">
+                <a href="index.html">Vizioni kryesor</a>
+                <a href="technology.html">Teknologjia në vitin 2050</a>
+                <a href="military.html" aria-current="page">Siguria dhe mbrojtja</a>
+                <a href="world.html">Kosova në botë</a>
+                <a href="hopes.html">Shpresat e mia</a>
+                <a href="projects.html">Projektet tona</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="wide page" id="main">
+        <article class="document" id="top">
+            <header class="document-header">
+                <p class="document-label">VIZION PERSONAL · SIGURIA NË VITIN 2050</p>
+                <h1>Siguria dhe mbrojtja në Kosovën e vitit 2050</h1>
+                <p class="standfirst">E përfytyroj një forcë profesionale që mbron njerëzit, ndihmon komunitetet në kohë krize dhe punon për paqe—gjithmonë nën ligj dhe mbikëqyrje civile.</p>
+                <div class="document-meta" aria-label="Detajet e dokumentit">
+                    <span>Një vizion për shërbim publik</span>
+                    <span>Jo plan apo parashikim ushtarak</span>
+                </div>
+                <aside class="notice" aria-label="Njoftim i rëndësishëm">
+                    <strong>Koncept jozyrtar:</strong> Kjo është një ide imagjinare për vitin 2050, jo faqe e qeverisë dhe jo plan ushtarak. Fokusi është te mbrojtja e civilëve, ndihma humanitare dhe reagimi ndaj emergjencave—jo te armët apo taktikat luftarake.
+                </aside>
+            </header>
+
+            <div class="reading-layout">
+                <nav class="contents" aria-label="Përmbajtja e faqes së sigurisë">
+                    <h2>Në këtë faqe</h2>
+                    <ol>
+                        <li><a href="#service">Shërbim dhe përgjegjësi</a></li>
+                        <li><a href="#emergencies">Emergjenca dhe shpëtim</a></li>
+                        <li><a href="#health">Shëndeti dhe inteligjenca artificiale</a></li>
+                        <li><a href="#vehicles">Automjete mbrojtëse</a></li>
+                        <li><a href="#digital-safety">Siguria digjitale</a></li>
+                        <li><a href="#cooperation">Bashkëpunim për paqe</a></li>
+                        <li><a href="#future">E ardhmja që shpresoj</a></li>
+                    </ol>
+                </nav>
+
+                <div class="article">
+                    <section id="service">
+                        <h2>Një forcë që i shërben publikut</h2>
+                        <p>Në Kosovën që përfytyroj, forcat e sigurisë janë profesionale, të përgatitura dhe të respektuara. Detyra e tyre është të mbrojnë njerëzit dhe të ndihmojnë vendin të qëndrojë i sigurt e paqësor. Ato veprojnë sipas ligjeve, respektojnë të drejtat e njeriut dhe u përgjigjen institucioneve civile demokratike.</p>
+                        <p>Besimi i publikut do të ishte po aq i rëndësishëm sa pajisjet: vendimet do të merreshin me përgjegjësi, shërbimi do të ishte transparent dhe çdo pjesëtar do të trajtohej me dinjitet. Një institucion i fortë duhet t'u shërbejë të gjithë njerëzve të Kosovës.</p>
+                    </section>
+
+                    <section id="emergencies">
+                        <h2>Gati për të ndihmuar në emergjenca</h2>
+                        <p>Unë përfytyroj ekipe të trajnuara që punojnë krah për krah me zjarrfikësit, mjekët dhe shërbimet lokale gjatë përmbytjeve, zjarreve, tërmeteve dhe stuhive të rënda. Qendra të përbashkëta mund të koordinojnë ndihmën, ndërsa sistemet e paralajmërimit dhe komunikimit i informojnë njerëzit se ku të gjejnë ndihmë të sigurt.</p>
+                        <p>Robotët e kërkim-shpëtimit, pajisjet mjekësore të lëvizshme dhe mjetet për evakuim mund të ndihmojnë në vende ku është e rrezikshme të hyjnë njerëzit. Qëllimi do të ishte i qartë: të mbrohen jetët dhe të ndihmohen komunitetet të rimëkëmben.</p>
+                    </section>
+
+                    <section id="health">
+                        <h2>Kujdes mjekësor, edhe për pjesëtarët e ushtrisë</h2>
+                        <p>Shpresoj që çdo pjesëtar i shërbimeve të sigurisë të ketë qasje në kujdes shëndetësor cilësor, mbështetje për shëndetin mendor dhe rehabilitim kur i nevojitet. Kujdesi i mirë për njerëzit që shërbejnë është pjesë e përgjegjësisë ndaj tyre dhe familjeve të tyre.</p>
+                        <p>Vëllai im, Meris Bellagoshi, ka krijuar një mjet të inteligjencës artificiale që shqyrton fotografi të lëkurës për të sinjalizuar shenja që mund të kenë nevojë për kontroll nga mjeku. Është ide për ndihmë mjekësore, jo teknologji luftarake. Mjeti nuk vendos diagnozë dhe nuk zëvendëson mjekun; çdo përdorim shëndetësor do të kërkonte vlerësim profesional dhe mbrojtje të privatësisë.</p>
+                    </section>
+
+                    <section id="vehicles">
+                        <h2>Automjete që mbrojnë dhe shpëtojnë</h2>
+                        <p>Unë përfytyroj automjete të mbrojtura që transportojnë ekipet mjekësore, furnizimet e ndihmës së shpejtë ose njerëzit drejt një vendi të sigurt gjatë fatkeqësive. Ato do të projektoheshin për evakuim, ndihmë humanitare dhe mbrojtje të personave—jo për sulm.</p>
+                        <p>Po ashtu, pajisjet e mira mbrojtëse, ambulancat e përshtatshme dhe mjetet e kërkim-shpëtimit mund të ndihmojnë shërbimet emergjente të punojnë më sigurt. Për mua, suksesi matet me jetët që mbrohen dhe ndihmën që mbërrin te njerëzit.</p>
+                    </section>
+
+                    <section id="digital-safety">
+                        <h2>Komunikime dhe siguri digjitale</h2>
+                        <p>Në një të ardhme moderne, shërbimet publike duhet të jenë në gjendje të komunikojnë edhe gjatë ndërprerjeve ose fatkeqësive. E përfytyroj vendin të përgatitur për të mbrojtur informacionin e qytetarëve, për të mbajtur shërbimet thelbësore funksionale dhe për t'i njoftuar njerëzit qartë kur ndodh një emergjencë.</p>
+                        <p>Kjo punë do të bëhej nga ekspertë të trajnuar, me respekt për privatësinë dhe ligjin. Qëllimi do të ishte parandalimi i dëmeve dhe mbajtja e publikut të informuar, jo mbikëqyrja e panevojshme e njerëzve.</p>
+                    </section>
+
+                    <section id="cooperation">
+                        <h2>Bashkëpunim dhe përgatitje për paqe</h2>
+                        <p>Shpresoj që Kosova të bashkëpunojë me partnerë ndërkombëtarë për ndihmë humanitare, reagim ndaj fatkeqësive dhe ruajtje të paqes. Trajnimi i përbashkët për ndihmën e parë, evakuimet dhe komunikimin në kriza mund t'i bëjë komunitetet më të përgatitura.</p>
+                        <p>Një Kosovë e sigurt nuk ndërtohet vetëm nga ushtria. Ajo ndërtohet edhe nga institucione të besueshme, mjekë e zjarrfikës të përgatitur, shkolla që mësojnë sigurinë dhe komunitete që kujdesen për njëri-tjetrin.</p>
+                    </section>
+
+                    <section id="future">
+                        <h2>E ardhmja që shpresoj</h2>
+                        <p>Deri në vitin 2050, shpresoj që forcat e sigurisë së Kosovës të njihen për profesionalizëm, dhembshuri dhe shërbim ndaj publikut. Teknologjia më e vlefshme do të ishte ajo që ndihmon mjekët, shpëtuesit dhe komunitetet të reagojnë më shpejt e më sigurt.</p>
+                        <p class="closing-thought">Vizioni im për siguri është i thjeshtë: të mbrojmë njerëzit, të ndihmojmë kur ka nevojë dhe të punojmë për një të ardhme paqësore.</p>
+                    </section>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="wide footer-inner">
+            <p><strong>Vizion personal dhe jozyrtar.</strong> Kjo faqe nuk është krijuar, miratuar ose sponsorizuar nga asnjë qeveri apo organizatë. Idetë për vitin 2050 janë imagjinare dhe nuk përbëjnë plan ushtarak.<br><br><strong>Punuar nga:</strong> Meris Bellagoshi dhe Almir Bellagoshi.</p>
+            <a href="#top">Kthehu në fillim ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
